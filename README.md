@@ -1,59 +1,54 @@
-# ScreenRecorder
+# Screen Recorder
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.0.
+A browser-based screen recording application built with Angular 21.
 
-## Development server
+## Features
 
-To start a local development server, run:
+- Record your screen with audio
+- Capture microphone audio alongside screen content
+- Download recordings as WebM files
+- Uses WebM VP9 codec for high-quality compression
 
-```bash
-ng serve
-```
+## Getting Started
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### Prerequisites
 
-## Code scaffolding
+- Node.js (npm)
+- Modern browser with MediaRecorder support
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### Installation
 
 ```bash
-ng generate --help
+npm install
 ```
 
-## Building
-
-To build the project run:
+### Development
 
 ```bash
-ng build
+npm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Navigate to `http://localhost:4200/`.
 
-## Running unit tests
+## Usage
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+1. Click **Record** to start recording
+2. Select a screen, window, or tab to record
+3. Grant microphone permissions when prompted
+4. Click **Stop Recording** or use the browser's "Stop sharing" button
+5. Click **Download Video** to save the recording
 
-```bash
-ng test
-```
+## Tech Stack
 
-## Running end-to-end tests
+- Angular 21
+- TypeScript
+- MediaRecorder API
+- WebM format (VP9 codec)
 
-For end-to-end (e2e) testing, run:
+## Browser Support
 
-```bash
-ng e2e
-```
+Requires a browser that supports:
+- `navigator.mediaDevices.getDisplayMedia()`
+- `MediaRecorder` with `video/webm; codecs=vp9`
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Supported browsers: Chrome, Edge, Firefox, Opera
